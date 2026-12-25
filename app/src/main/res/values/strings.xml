@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Sonometro</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_history">Historial (%1$d)</string>
+    <string name="action_start">Iniciar</string>
+    <string name="action_stop">Detener</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_save_history">Guardar en historial</string>
+    <string name="action_clear_all">Limpiar todo</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_export_csv">CSV</string>
+    <string name="action_export_json">JSON</string>
+    <string name="action_simulator">Simulador</string>
+    <string name="action_allow_mic">Permitir micrófono</string>
+    <string name="action_verify">Verificar</string>
+    <string name="action_allow_alerts">Permitir alertas</string>
+    <string name="action_notif_active">Activa en barra</string>
+    <string name="action_notif_paused">Pausada</string>
+    <string name="action_open_pip">Abrir flotante</string>
+    <string name="action_close_pip">Cerrar flotante</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+
+    <string name="cd_floating_window">Ventana flotante (PiP)</string>
+    <string name="cd_settings">Configuración</string>
+    <string name="cd_close_settings">Cerrar configuración</string>
+    <string name="cd_close_mini_monitor">Cerrar mini-monitor</string>
+    <string name="cd_delete_session">Eliminar sesión</string>
+    <string name="cd_decrease_low_threshold">Disminuir umbral bajo</string>
+    <string name="cd_increase_low_threshold">Aumentar umbral bajo</string>
+    <string name="cd_decrease_high_threshold">Disminuir umbral alto</string>
+    <string name="cd_increase_high_threshold">Aumentar umbral alto</string>
+
+    <string name="perm_required">Permisos requeridos:</string>
+    <string name="perm_mic">Micrófono</string>
+    <string name="perm_notifications">Notificaciones</string>
+    <string name="perm_status_granted">Concedido</string>
+    <string name="perm_status_denied">Denegado</string>
+    <string name="perm_status_pending">Pendiente</string>
+
+    <string name="meter_waiting">Sonómetro en espera</string>
+    <string name="meter_avg_label">Prom. %1$d s</string>
+    <string name="meter_chart_title">Historial del nivel de ruido</string>
+    <string name="meter_chart_empty">Inicia el monitoreo o el simulador para graficar el nivel de ruido y los promedios por zona.</string>
+    <string name="meter_legend_inst">Inst.</string>
+    <string name="meter_legend_avg">Prom. (%1$ds)</string>
+    <string name="meter_key_blue">Línea azul: Prom. %1$d s</string>
+
+    <string name="zone_low_label">Nivel Bajo · Poco Audible</string>
+    <string name="zone_ideal_label">Rango Ideal · Discurso Óptimo</string>
+    <string name="zone_high_label">Nivel Alto · Riesgo de Saturación</string>
+    <string name="zone_low_short">BAJO</string>
+    <string name="zone_ideal_short">IDEAL</string>
+    <string name="zone_high_short">ALTO</string>
+    <string name="zone_low_tag">Naranja</string>
+    <string name="zone_ideal_tag">Verde</string>
+    <string name="zone_high_tag">Rojo</string>
+
+    <string name="alert_too_high">Audio muy alto</string>
+    <string name="alert_too_low">Audio muy bajo</string>
+    <string name="alert_title_low">Audio demasiado bajo en auditorio</string>
+    <string name="alert_title_high">Exceso de volumen en auditorio</string>
+    <string name="alert_title_ideal">Discurso en rango ideal</string>
+
+    <string name="history_empty_title">Aún no hay sesiones guardadas en el historial</string>
+    <string name="history_empty_body">Cuando inicies el monitoreo con micrófono o simulador y lo detengas (o pulses Guardar en historial), la curva de ruido y todas las alertas quedarán registradas aquí.</string>
+    <string name="history_sessions_title">Sesiones registradas (%1$d)</string>
+    <string name="history_name_placeholder">Ej. Auditorio Principal · Ponencia inaugural</string>
+    <string name="history_capture_active">Captura en curso (%1$d muestras · %2$d alertas)</string>
+    <string name="history_capture_ready">Última captura lista (%1$d muestras · %2$d alertas)</string>
+    <string name="history_saved_notice">Sesión \"%1$s\" guardada en el historial.</string>
+    <string name="history_chart_title">Curva acústica de la sesión</string>
+    <string name="history_alerts_title">Registro de alertas por promedio (%1$d)</string>
+    <string name="history_alerts_empty">Sin excursiones sostenidas fuera del rango ideal durante esta sesión.</string>
+    <string name="history_active_alerts_title">Alertas de la sesión activa (%1$d)</string>
+    <string name="history_clear_confirm_title">¿Eliminar todo el historial?</string>
+    <string name="history_clear_confirm_body">Se borrarán permanentemente todas las sesiones registradas y sus alertas.</string>
+
+    <string name="settings_title">Configuración de Sonometro</string>
+    <string name="settings_sec_permissions">Permisos y ventana flotante</string>
+    <string name="settings_sec_presets">Perfiles de auditorio</string>
+    <string name="settings_sec_thresholds">Umbrales de zonas y promedio</string>
+    <string name="settings_sec_calibration">Calibración y sistema</string>
+    <string name="settings_sec_simulator">Simulador de prueba (sin micrófono)</string>
+    <string name="settings_mic_perm">Permiso de micrófono</string>
+    <string name="settings_notif_perm">Alertas en barra de notificaciones</string>
+    <string name="settings_pip_title">Ventana flotante (PiP)</string>
+    <string name="settings_pip_desc">Mantiene la barra de color visible sobre otras apps</string>
+    <string name="settings_low_threshold">Umbral bajo (Naranja &lt; dB)</string>
+    <string name="settings_high_threshold">Umbral alto (Rojo &gt; dB)</string>
+    <string name="settings_avg_window">Segundos de promedio para alerta</string>
+    <string name="settings_response_fast">Rápida</string>
+    <string name="settings_response_slow">Lenta</string>
+    <string name="settings_cal_trim">Ajuste de calibración del micrófono</string>
+    <string name="settings_vibrate">Vibración en alerta</string>
+    <string name="settings_keep_awake">Mantener pantalla encendida</string>
+    <string name="settings_sim_dynamic">Ciclo 3 colores</string>
+    <string name="settings_sim_ideal">Verde · Ideal</string>
+    <string name="settings_sim_low">Naranja · Bajo</string>
+    <string name="settings_sim_high">Rojo · Alto</string>
+    <string name="settings_yes">SÍ</string>
+    <string name="settings_no">NO</string>
+
+    <string name="mic_error_denied">Permiso de micrófono denegado. Habilítalo en ajustes o usa el Simulador AV.</string>
+    <string name="mic_error_unavailable">No se pudo iniciar el micrófono del dispositivo. Puedes probar todas las alertas con el Simulador AV.</string>
+    <string name="notif_channel_live">Monitoreo en vivo</string>
+    <string name="notif_channel_live_desc">Muestra el nivel actual de decibelios y el color de zona mientras el sonómetro está activo.</string>
+    <string name="notif_channel_alert">Alertas de volumen AV</string>
+    <string name="notif_channel_alert_desc">Notificaciones cuando el promedio móvil supera o queda bajo los umbrales configurados.</string>
+</resources>

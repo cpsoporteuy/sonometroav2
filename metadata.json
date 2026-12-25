@@ -1,0 +1,6 @@
+{
+  "name": "Sonometro",
+  "description": "Asistente AV en tiempo real con sonómetro por zonas de color para discurso en auditorio, barra de notificaciones activa, ventana flotante, alertas por promedio móvil e historial de ruido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

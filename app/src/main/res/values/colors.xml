@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="console_bg">#090D14</color>
+    <color name="console_surface">#0E1420</color>
+    <color name="emerald_ideal">#10B981</color>
+    <color name="amber_low">#F59E0B</color>
+    <color name="rose_high">#EF4444</color>
+</resources>
